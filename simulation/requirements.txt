@@ -172,6 +172,6 @@ wcwidth @ file:///Users/ktietz/demo/mc3/conda-bld/wcwidth_1629357192024/work
 webencodings @ file:///work/perseverance-python-buildout/croot/webencodings_1698866454420/work
 websocket-client @ file:///croot/websocket-client_1715878298792/work
 Werkzeug @ file:///home/conda/feedstock_root/build_artifacts/werkzeug_1733160440960/work
-wheel==0.45.1
+wheel==0.46.2
 xrootd @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_xrootd_1742590252/work/build-dir/bindings/python
 zipp @ file:///home/conda/feedstock_root/build_artifacts/zipp_1749421620841/work
