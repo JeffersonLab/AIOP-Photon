@@ -157,7 +157,7 @@ termcolor==3.1.0
 terminado @ file:///work/perseverance-python-buildout/croot/terminado_1698874934826/work
 threadpoolctl==3.6.0
 tinycss2 @ file:///croot/tinycss2_1738337643607/work
-torch==2.6.0
+torch==2.13.0
 tornado @ file:///croot/tornado_1733960490606/work
 tqdm @ file:///croot/tqdm_1738943501192/work
 traitlets @ file:///croot/traitlets_1718227057033/work
