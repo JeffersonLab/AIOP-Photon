@@ -38,7 +38,7 @@ fastjsonschema @ file:///croot/python-fastjsonschema_1731939362158/work
 filelock==3.18.0
 fire==0.7.0
 fonttools==4.57.0
-fsspec==2025.3.2
+fsspec==2026.6.0
 gpytorch==1.14
 grpcio @ file:///home/conda/feedstock_root/build_artifacts/grpc-split_1759612240903/work
 gym==0.26.2
